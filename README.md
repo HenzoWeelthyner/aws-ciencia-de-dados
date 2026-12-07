@@ -41,7 +41,7 @@ O projeto utiliza uma base de dados relacionada a doenças cardíacas (`heart.cs
 aws-ciencia-de-dados/
 │
 ├── notebooks/
-│   └── aws_ciencia_de_dados_corrigido.ipynb
+│   └── aws_ciencia_de_dados.ipynb
 │
 ├── sql/
 │   └── consultas_athena.sql
